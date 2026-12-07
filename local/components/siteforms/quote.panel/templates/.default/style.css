@@ -1,0 +1,59 @@
+/* ==========================================================================
+   Формы сайта — siteforms:quote.panel, шаблон по умолчанию
+   --------------------------------------------------------------------------
+   Основные классы панели (.quote-panel, .quote-empty, .quote-list, .check,
+   .form-status, .form-success) описаны в общем styles.css. Здесь только те
+   размеры, которые в вёрстке стояли инлайном, — по проекту мы их выносим.
+   ========================================================================== */
+
+/* Форма-карточка внутри панели */
+.quote-panel__form {
+    padding: 20px;
+}
+.quote-panel__form-title {
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+/* Пустое состояние */
+.quote-empty__ico .icon {
+    width: 26px;
+    height: 26px;
+}
+.quote-empty h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+.quote-empty p {
+    font-size: 14px;
+}
+.quote-empty .btn {
+    margin-top: 18px;
+}
+
+/* Примечание под списком позиций */
+[data-quote-filled] .quote-panel__note {
+    margin-top: 12px;
+}
+
+/* Поле «Интересующие товары» — в вёрстке высота задавалась инлайном */
+textarea[data-quote-products] {
+    min-height: 76px;
+}
+
+/* Номер заявки появляется только когда сервер его вернул */
+[data-lead-number]:empty {
+    display: none;
+}
+
+/* Страховка: эти два класса живут в no-inline.css. Дублируем здесь, чтобы
+   панель выглядела правильно независимо от того, подключён ли тот файл. */
+.fieldset-reset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+.link-inline {
+    color: var(--c-brand);
+    text-decoration: underline;
+}
